@@ -1,0 +1,24 @@
+{
+  "unversionedId": "vendors/registration",
+  "id": "vendors/registration",
+  "title": "Inscription des Vendeurs sur TokpaEnLigne",
+  "description": "Bienvenue dans la section dédiée à l'inscription des vendeurs sur TokpaEnLigne. Ce guide vous accompagnera à travers le processus d'inscription et vous fournira toutes les informations nécessaires pour créer votre boutique en ligne.",
+  "source": "@site/docs/vendors/registration.md",
+  "sourceDirName": "vendors",
+  "slug": "/vendors/registration",
+  "permalink": "/docs/vendors/registration",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/vendors/registration.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Méthodes de paiement",
+    "permalink": "/docs/users/payments"
+  },
+  "next": {
+    "title": "Gestion de la boutique en ligne",
+    "permalink": "/docs/vendors/shop-management"
+  }
+}

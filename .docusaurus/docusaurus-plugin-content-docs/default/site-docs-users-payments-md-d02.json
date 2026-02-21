@@ -1,0 +1,24 @@
+{
+  "unversionedId": "users/payments",
+  "id": "users/payments",
+  "title": "Méthodes de paiement",
+  "description": "Dans cette section, nous allons explorer les différentes méthodes de paiement disponibles sur la plateforme TokpaEnLigne, ainsi que les mesures de sécurité mises en place pour garantir la sécurité de vos transactions.",
+  "source": "@site/docs/users/payments.md",
+  "sourceDirName": "users",
+  "slug": "/users/payments",
+  "permalink": "/docs/users/payments",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/users/payments.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Passer une commande sur TokpaEnLigne",
+    "permalink": "/docs/users/ordering"
+  },
+  "next": {
+    "title": "Inscription des Vendeurs sur TokpaEnLigne",
+    "permalink": "/docs/vendors/registration"
+  }
+}

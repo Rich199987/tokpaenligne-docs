@@ -1,0 +1,24 @@
+{
+  "unversionedId": "users/ordering",
+  "id": "users/ordering",
+  "title": "Passer une commande sur TokpaEnLigne",
+  "description": "Dans cette section, nous allons détailler le processus pour rechercher des produits, les ajouter à votre panier et finaliser vos commandes sur la plateforme TokpaEnLigne.",
+  "source": "@site/docs/users/ordering.md",
+  "sourceDirName": "users",
+  "slug": "/users/ordering",
+  "permalink": "/docs/users/ordering",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/users/ordering.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Guide de démarrage pour les utilisateurs",
+    "permalink": "/docs/users/getting-started"
+  },
+  "next": {
+    "title": "Méthodes de paiement",
+    "permalink": "/docs/users/payments"
+  }
+}

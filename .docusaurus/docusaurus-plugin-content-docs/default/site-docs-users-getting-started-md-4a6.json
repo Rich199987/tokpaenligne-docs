@@ -1,0 +1,24 @@
+{
+  "unversionedId": "users/getting-started",
+  "id": "users/getting-started",
+  "title": "Guide de démarrage pour les utilisateurs",
+  "description": "Bienvenue dans le guide de démarrage de TokpaEnLigne. Ce document vous aidera à créer votre compte et à vous familiariser avec la plateforme.",
+  "source": "@site/docs/users/getting-started.md",
+  "sourceDirName": "users",
+  "slug": "/users/getting-started",
+  "permalink": "/docs/users/getting-started",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/users/getting-started.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Bienvenue sur la documentation de TokpaEnLigne",
+    "permalink": "/docs/intro"
+  },
+  "next": {
+    "title": "Passer une commande sur TokpaEnLigne",
+    "permalink": "/docs/users/ordering"
+  }
+}

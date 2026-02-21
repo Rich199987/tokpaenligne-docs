@@ -1,0 +1,22 @@
+{
+  "blogPosts": [
+    {
+      "id": "/welcome",
+      "metadata": {
+        "permalink": "/blog/welcome",
+        "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/blog/blog/welcome.md",
+        "source": "@site/blog/welcome.md",
+        "title": "Bienvenue sur le blog de TokpaEnLigne",
+        "description": "Nous sommes ravis de vous accueillir sur le blog de TokpaEnLigne ! Ce blog est dédié à partager des nouvelles, des mises à jour et des conseils concernant notre plateforme de commerce électronique.",
+        "date": "2026-02-21T14:00:37.242Z",
+        "formattedDate": "February 21, 2026",
+        "tags": [],
+        "readingTime": 0.61,
+        "hasTruncateMarker": false,
+        "authors": [],
+        "frontMatter": {}
+      },
+      "content": "Nous sommes ravis de vous accueillir sur le blog de **TokpaEnLigne** ! Ce blog est dédié à partager des nouvelles, des mises à jour et des conseils concernant notre plateforme de commerce électronique.\n\n## Ce que vous pouvez attendre\n\nDans ce blog, vous trouverez :\n\n- Des articles sur les nouvelles fonctionnalités de la plateforme\n- Des conseils pour les utilisateurs, vendeurs et partenaires\n- Des études de cas et des témoignages de succès\n- Des informations sur les événements et les initiatives de TokpaEnLigne\n\nNous espérons que ce blog vous sera utile et informatif. Restez à l'écoute pour nos prochaines publications !\n\n👉 N'hésitez pas à explorer les autres sections de notre documentation pour en savoir plus sur l'utilisation de TokpaEnLigne."
+    }
+  ]
+}

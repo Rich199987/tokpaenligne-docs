@@ -1,0 +1,24 @@
+{
+  "unversionedId": "developers/architecture",
+  "id": "developers/architecture",
+  "title": "Architecture de la plateforme TokpaEnLigne",
+  "description": "Introduction",
+  "source": "@site/docs/developers/architecture.md",
+  "sourceDirName": "developers",
+  "slug": "/developers/architecture",
+  "permalink": "/docs/developers/architecture",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/developers/architecture.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Gestion des utilisateurs",
+    "permalink": "/docs/admin/user-management"
+  },
+  "next": {
+    "title": "Documentation de l'API TokpaEnLigne",
+    "permalink": "/docs/developers/api"
+  }
+}

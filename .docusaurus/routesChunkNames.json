@@ -1,0 +1,143 @@
+{
+  "/__docusaurus/debug-a6c": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    }
+  },
+  "/__docusaurus/debug/config-2e1": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    }
+  },
+  "/__docusaurus/debug/content-1eb": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    },
+    "allContent": "allContent---docusaurus-debug-content-246-9aa"
+  },
+  "/__docusaurus/debug/globalData-850": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    }
+  },
+  "/__docusaurus/debug/metadata-919": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    }
+  },
+  "/__docusaurus/debug/registry-ba3": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    }
+  },
+  "/__docusaurus/debug/routes-ea1": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-0-fb-12a"
+    }
+  },
+  "/blog-5d4": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---blog-88-a-52e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blogacf-046"
+      }
+    ],
+    "metadata": "metadata---blogb-2-b-df1"
+  },
+  "/blog/archive-47b": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---blog-88-a-52e"
+    },
+    "archive": "archive---blog-archiveb-2-f-393"
+  },
+  "/blog/welcome-d8d": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "plugin": "plugin---blog-88-a-52e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-welcomea-95-cbc"
+  },
+  "/docs-acf": {
+    "__comp": "__comp---theme-doc-page-1-be-9be",
+    "__context": {
+      "plugin": "plugin---docse-69-62a"
+    },
+    "versionMetadata": "versionMetadata---docs-935-398"
+  },
+  "/docs/admin/dashboard-6ef": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-admin-dashboard-32-d-c8a"
+  },
+  "/docs/admin/user-management-21a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-admin-user-managementabb-cd4"
+  },
+  "/docs/developers/api-a9c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-developers-api-2-c-3-576"
+  },
+  "/docs/developers/architecture-7e3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-developers-architecturea-66-8c3"
+  },
+  "/docs/developers/deployment-f37": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-developers-deploymentb-6-e-c3f"
+  },
+  "/docs/intro-6e9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-intro-0-e-3-be1"
+  },
+  "/docs/partners/agents-c93": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-partners-agents-4-b-9-80a"
+  },
+  "/docs/partners/delivery-47b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-partners-delivery-86-a-45e"
+  },
+  "/docs/users/getting-started-5f6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-users-getting-started-4-a-6-7a4"
+  },
+  "/docs/users/ordering-3de": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-users-orderingcde-6d8"
+  },
+  "/docs/users/payments-a86": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-users-paymentsd-02-425"
+  },
+  "/docs/vendors/order-processing-e9d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-vendors-order-processing-55-f-e9b"
+  },
+  "/docs/vendors/registration-6c5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-vendors-registration-2-bd-479"
+  },
+  "/docs/vendors/shop-management-f6a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-vendors-shop-managementb-14-ec8"
+  },
+  "/-1f3": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---df-1-c6c"
+    },
+    "config": "config---5-e-9-4f3"
+  }
+}

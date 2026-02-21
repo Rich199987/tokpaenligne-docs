@@ -1,0 +1,24 @@
+{
+  "unversionedId": "admin/dashboard",
+  "id": "admin/dashboard",
+  "title": "Tableau de bord administratif",
+  "description": "Le tableau de bord administratif de TokpaEnLigne est l'interface principale pour les administrateurs de la plateforme. Il offre une vue d'ensemble des activités et des fonctionnalités essentielles pour gérer efficacement la marketplace.",
+  "source": "@site/docs/admin/dashboard.md",
+  "sourceDirName": "admin",
+  "slug": "/admin/dashboard",
+  "permalink": "/docs/admin/dashboard",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/admin/dashboard.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Agents de TokpaEnLigne",
+    "permalink": "/docs/partners/agents"
+  },
+  "next": {
+    "title": "Gestion des utilisateurs",
+    "permalink": "/docs/admin/user-management"
+  }
+}

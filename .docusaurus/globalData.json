@@ -1,0 +1,98 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "admin/dashboard",
+              "path": "/docs/admin/dashboard",
+              "sidebar": "docs"
+            },
+            {
+              "id": "admin/user-management",
+              "path": "/docs/admin/user-management",
+              "sidebar": "docs"
+            },
+            {
+              "id": "developers/api",
+              "path": "/docs/developers/api",
+              "sidebar": "docs"
+            },
+            {
+              "id": "developers/architecture",
+              "path": "/docs/developers/architecture",
+              "sidebar": "docs"
+            },
+            {
+              "id": "developers/deployment",
+              "path": "/docs/developers/deployment",
+              "sidebar": "docs"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "docs"
+            },
+            {
+              "id": "partners/agents",
+              "path": "/docs/partners/agents",
+              "sidebar": "docs"
+            },
+            {
+              "id": "partners/delivery",
+              "path": "/docs/partners/delivery",
+              "sidebar": "docs"
+            },
+            {
+              "id": "users/getting-started",
+              "path": "/docs/users/getting-started",
+              "sidebar": "docs"
+            },
+            {
+              "id": "users/ordering",
+              "path": "/docs/users/ordering",
+              "sidebar": "docs"
+            },
+            {
+              "id": "users/payments",
+              "path": "/docs/users/payments",
+              "sidebar": "docs"
+            },
+            {
+              "id": "vendors/order-processing",
+              "path": "/docs/vendors/order-processing",
+              "sidebar": "docs"
+            },
+            {
+              "id": "vendors/registration",
+              "path": "/docs/vendors/registration",
+              "sidebar": "docs"
+            },
+            {
+              "id": "vendors/shop-management",
+              "path": "/docs/vendors/shop-management",
+              "sidebar": "docs"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "docs": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

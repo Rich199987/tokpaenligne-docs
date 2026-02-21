@@ -1,0 +1,24 @@
+{
+  "unversionedId": "admin/user-management",
+  "id": "admin/user-management",
+  "title": "Gestion des utilisateurs",
+  "description": "Dans cette section, vous apprendrez comment les administrateurs peuvent gérer les utilisateurs sur la plateforme TokpaEnLigne. Cela inclut la validation des vendeurs, la gestion des comptes utilisateurs et l'assurance d'une expérience sécurisée et fluide pour tous les utilisateurs.",
+  "source": "@site/docs/admin/user-management.md",
+  "sourceDirName": "admin",
+  "slug": "/admin/user-management",
+  "permalink": "/docs/admin/user-management",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/admin/user-management.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Tableau de bord administratif",
+    "permalink": "/docs/admin/dashboard"
+  },
+  "next": {
+    "title": "Architecture de la plateforme TokpaEnLigne",
+    "permalink": "/docs/developers/architecture"
+  }
+}

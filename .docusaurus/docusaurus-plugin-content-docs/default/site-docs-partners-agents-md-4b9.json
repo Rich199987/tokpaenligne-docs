@@ -1,0 +1,24 @@
+{
+  "unversionedId": "partners/agents",
+  "id": "partners/agents",
+  "title": "Agents de TokpaEnLigne",
+  "description": "Bienvenue dans la section dédiée aux agents de TokpaEnLigne. Les agents jouent un rôle crucial dans le développement de notre plateforme en aidant à recruter des vendeurs et à promouvoir les produits dans leurs localités.",
+  "source": "@site/docs/partners/agents.md",
+  "sourceDirName": "partners",
+  "slug": "/partners/agents",
+  "permalink": "/docs/partners/agents",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/partners/agents.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Rôle des Partenaires de Livraison",
+    "permalink": "/docs/partners/delivery"
+  },
+  "next": {
+    "title": "Tableau de bord administratif",
+    "permalink": "/docs/admin/dashboard"
+  }
+}

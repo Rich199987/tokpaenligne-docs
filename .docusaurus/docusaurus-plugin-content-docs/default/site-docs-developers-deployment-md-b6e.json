@@ -1,0 +1,20 @@
+{
+  "unversionedId": "developers/deployment",
+  "id": "developers/deployment",
+  "title": "Déploiement de TokpaEnLigne",
+  "description": "Ce document fournit des instructions sur la façon de déployer l'application TokpaEnLigne. Suivez les étapes ci-dessous pour assurer un déploiement réussi.",
+  "source": "@site/docs/developers/deployment.md",
+  "sourceDirName": "developers",
+  "slug": "/developers/deployment",
+  "permalink": "/docs/developers/deployment",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/developers/deployment.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Documentation de l'API TokpaEnLigne",
+    "permalink": "/docs/developers/api"
+  }
+}

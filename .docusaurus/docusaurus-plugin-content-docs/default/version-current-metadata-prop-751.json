@@ -1,0 +1,232 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "docs": [
+      {
+        "type": "category",
+        "label": "Introduction",
+        "items": [
+          {
+            "type": "link",
+            "label": "Bienvenue sur la documentation de TokpaEnLigne",
+            "href": "/docs/intro",
+            "docId": "intro"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Utilisateurs",
+        "items": [
+          {
+            "type": "link",
+            "label": "Guide de démarrage pour les utilisateurs",
+            "href": "/docs/users/getting-started",
+            "docId": "users/getting-started"
+          },
+          {
+            "type": "link",
+            "label": "Passer une commande sur TokpaEnLigne",
+            "href": "/docs/users/ordering",
+            "docId": "users/ordering"
+          },
+          {
+            "type": "link",
+            "label": "Méthodes de paiement",
+            "href": "/docs/users/payments",
+            "docId": "users/payments"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Vendeurs",
+        "items": [
+          {
+            "type": "link",
+            "label": "Inscription des Vendeurs sur TokpaEnLigne",
+            "href": "/docs/vendors/registration",
+            "docId": "vendors/registration"
+          },
+          {
+            "type": "link",
+            "label": "Gestion de la boutique en ligne",
+            "href": "/docs/vendors/shop-management",
+            "docId": "vendors/shop-management"
+          },
+          {
+            "type": "link",
+            "label": "Traitement des commandes",
+            "href": "/docs/vendors/order-processing",
+            "docId": "vendors/order-processing"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Partenaires",
+        "items": [
+          {
+            "type": "link",
+            "label": "Rôle des Partenaires de Livraison",
+            "href": "/docs/partners/delivery",
+            "docId": "partners/delivery"
+          },
+          {
+            "type": "link",
+            "label": "Agents de TokpaEnLigne",
+            "href": "/docs/partners/agents",
+            "docId": "partners/agents"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Administrateurs",
+        "items": [
+          {
+            "type": "link",
+            "label": "Tableau de bord administratif",
+            "href": "/docs/admin/dashboard",
+            "docId": "admin/dashboard"
+          },
+          {
+            "type": "link",
+            "label": "Gestion des utilisateurs",
+            "href": "/docs/admin/user-management",
+            "docId": "admin/user-management"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Développeurs",
+        "items": [
+          {
+            "type": "link",
+            "label": "Architecture de la plateforme TokpaEnLigne",
+            "href": "/docs/developers/architecture",
+            "docId": "developers/architecture"
+          },
+          {
+            "type": "link",
+            "label": "Documentation de l'API TokpaEnLigne",
+            "href": "/docs/developers/api",
+            "docId": "developers/api"
+          },
+          {
+            "type": "link",
+            "label": "Déploiement de TokpaEnLigne",
+            "href": "/docs/developers/deployment",
+            "docId": "developers/deployment"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "admin/dashboard": {
+      "id": "admin/dashboard",
+      "title": "Tableau de bord administratif",
+      "description": "Le tableau de bord administratif de TokpaEnLigne est l'interface principale pour les administrateurs de la plateforme. Il offre une vue d'ensemble des activités et des fonctionnalités essentielles pour gérer efficacement la marketplace.",
+      "sidebar": "docs"
+    },
+    "admin/user-management": {
+      "id": "admin/user-management",
+      "title": "Gestion des utilisateurs",
+      "description": "Dans cette section, vous apprendrez comment les administrateurs peuvent gérer les utilisateurs sur la plateforme TokpaEnLigne. Cela inclut la validation des vendeurs, la gestion des comptes utilisateurs et l'assurance d'une expérience sécurisée et fluide pour tous les utilisateurs.",
+      "sidebar": "docs"
+    },
+    "developers/api": {
+      "id": "developers/api",
+      "title": "Documentation de l'API TokpaEnLigne",
+      "description": "Introduction",
+      "sidebar": "docs"
+    },
+    "developers/architecture": {
+      "id": "developers/architecture",
+      "title": "Architecture de la plateforme TokpaEnLigne",
+      "description": "Introduction",
+      "sidebar": "docs"
+    },
+    "developers/deployment": {
+      "id": "developers/deployment",
+      "title": "Déploiement de TokpaEnLigne",
+      "description": "Ce document fournit des instructions sur la façon de déployer l'application TokpaEnLigne. Suivez les étapes ci-dessous pour assurer un déploiement réussi.",
+      "sidebar": "docs"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "Bienvenue sur la documentation de TokpaEnLigne",
+      "description": "Bienvenue dans la documentation officielle de TokpaEnLigne.",
+      "sidebar": "docs"
+    },
+    "partners/agents": {
+      "id": "partners/agents",
+      "title": "Agents de TokpaEnLigne",
+      "description": "Bienvenue dans la section dédiée aux agents de TokpaEnLigne. Les agents jouent un rôle crucial dans le développement de notre plateforme en aidant à recruter des vendeurs et à promouvoir les produits dans leurs localités.",
+      "sidebar": "docs"
+    },
+    "partners/delivery": {
+      "id": "partners/delivery",
+      "title": "Rôle des Partenaires de Livraison",
+      "description": "Les partenaires de livraison jouent un rôle crucial dans l'écosystème de TokpaEnLigne. Ils sont responsables de la livraison des produits commandés par les clients, garantissant ainsi une expérience d'achat fluide et efficace.",
+      "sidebar": "docs"
+    },
+    "users/getting-started": {
+      "id": "users/getting-started",
+      "title": "Guide de démarrage pour les utilisateurs",
+      "description": "Bienvenue dans le guide de démarrage de TokpaEnLigne. Ce document vous aidera à créer votre compte et à vous familiariser avec la plateforme.",
+      "sidebar": "docs"
+    },
+    "users/ordering": {
+      "id": "users/ordering",
+      "title": "Passer une commande sur TokpaEnLigne",
+      "description": "Dans cette section, nous allons détailler le processus pour rechercher des produits, les ajouter à votre panier et finaliser vos commandes sur la plateforme TokpaEnLigne.",
+      "sidebar": "docs"
+    },
+    "users/payments": {
+      "id": "users/payments",
+      "title": "Méthodes de paiement",
+      "description": "Dans cette section, nous allons explorer les différentes méthodes de paiement disponibles sur la plateforme TokpaEnLigne, ainsi que les mesures de sécurité mises en place pour garantir la sécurité de vos transactions.",
+      "sidebar": "docs"
+    },
+    "vendors/order-processing": {
+      "id": "vendors/order-processing",
+      "title": "Traitement des commandes",
+      "description": "Dans cette section, nous allons expliquer comment les vendeurs peuvent traiter les commandes reçues des clients et gérer leurs ventes sur la plateforme TokpaEnLigne.",
+      "sidebar": "docs"
+    },
+    "vendors/registration": {
+      "id": "vendors/registration",
+      "title": "Inscription des Vendeurs sur TokpaEnLigne",
+      "description": "Bienvenue dans la section dédiée à l'inscription des vendeurs sur TokpaEnLigne. Ce guide vous accompagnera à travers le processus d'inscription et vous fournira toutes les informations nécessaires pour créer votre boutique en ligne.",
+      "sidebar": "docs"
+    },
+    "vendors/shop-management": {
+      "id": "vendors/shop-management",
+      "title": "Gestion de la boutique en ligne",
+      "description": "Bienvenue dans le guide de gestion de votre boutique en ligne sur TokpaEnLigne. Ce document vous fournira toutes les informations nécessaires pour ajouter, modifier et supprimer des produits, ainsi que pour gérer efficacement votre boutique.",
+      "sidebar": "docs"
+    }
+  }
+}

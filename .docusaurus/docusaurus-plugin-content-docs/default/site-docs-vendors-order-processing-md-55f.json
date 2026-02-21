@@ -1,0 +1,24 @@
+{
+  "unversionedId": "vendors/order-processing",
+  "id": "vendors/order-processing",
+  "title": "Traitement des commandes",
+  "description": "Dans cette section, nous allons expliquer comment les vendeurs peuvent traiter les commandes reçues des clients et gérer leurs ventes sur la plateforme TokpaEnLigne.",
+  "source": "@site/docs/vendors/order-processing.md",
+  "sourceDirName": "vendors",
+  "slug": "/vendors/order-processing",
+  "permalink": "/docs/vendors/order-processing",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/vendors/order-processing.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Gestion de la boutique en ligne",
+    "permalink": "/docs/vendors/shop-management"
+  },
+  "next": {
+    "title": "Rôle des Partenaires de Livraison",
+    "permalink": "/docs/partners/delivery"
+  }
+}

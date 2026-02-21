@@ -1,0 +1,520 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/docs",
+          "tagsPath": "/docs/tags",
+          "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs",
+          "editUrlLocalized": "https://github.com/your-org/tokpaenligne-docs/edit/main/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "C:\\Users\\ADMIN\\tokpaenligne-docs\\sidebars.js",
+          "contentPath": "C:\\Users\\ADMIN\\tokpaenligne-docs\\docs",
+          "contentPathLocalized": "C:\\Users\\ADMIN\\tokpaenligne-docs\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "unversionedId": "admin/dashboard",
+              "id": "admin/dashboard",
+              "title": "Tableau de bord administratif",
+              "description": "Le tableau de bord administratif de TokpaEnLigne est l'interface principale pour les administrateurs de la plateforme. Il offre une vue d'ensemble des activités et des fonctionnalités essentielles pour gérer efficacement la marketplace.",
+              "source": "@site/docs/admin/dashboard.md",
+              "sourceDirName": "admin",
+              "slug": "/admin/dashboard",
+              "permalink": "/docs/admin/dashboard",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/admin/dashboard.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Agents de TokpaEnLigne",
+                "permalink": "/docs/partners/agents"
+              },
+              "next": {
+                "title": "Gestion des utilisateurs",
+                "permalink": "/docs/admin/user-management"
+              }
+            },
+            {
+              "unversionedId": "admin/user-management",
+              "id": "admin/user-management",
+              "title": "Gestion des utilisateurs",
+              "description": "Dans cette section, vous apprendrez comment les administrateurs peuvent gérer les utilisateurs sur la plateforme TokpaEnLigne. Cela inclut la validation des vendeurs, la gestion des comptes utilisateurs et l'assurance d'une expérience sécurisée et fluide pour tous les utilisateurs.",
+              "source": "@site/docs/admin/user-management.md",
+              "sourceDirName": "admin",
+              "slug": "/admin/user-management",
+              "permalink": "/docs/admin/user-management",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/admin/user-management.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Tableau de bord administratif",
+                "permalink": "/docs/admin/dashboard"
+              },
+              "next": {
+                "title": "Architecture de la plateforme TokpaEnLigne",
+                "permalink": "/docs/developers/architecture"
+              }
+            },
+            {
+              "unversionedId": "developers/api",
+              "id": "developers/api",
+              "title": "Documentation de l'API TokpaEnLigne",
+              "description": "Introduction",
+              "source": "@site/docs/developers/api.md",
+              "sourceDirName": "developers",
+              "slug": "/developers/api",
+              "permalink": "/docs/developers/api",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/developers/api.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Architecture de la plateforme TokpaEnLigne",
+                "permalink": "/docs/developers/architecture"
+              },
+              "next": {
+                "title": "Déploiement de TokpaEnLigne",
+                "permalink": "/docs/developers/deployment"
+              }
+            },
+            {
+              "unversionedId": "developers/architecture",
+              "id": "developers/architecture",
+              "title": "Architecture de la plateforme TokpaEnLigne",
+              "description": "Introduction",
+              "source": "@site/docs/developers/architecture.md",
+              "sourceDirName": "developers",
+              "slug": "/developers/architecture",
+              "permalink": "/docs/developers/architecture",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/developers/architecture.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Gestion des utilisateurs",
+                "permalink": "/docs/admin/user-management"
+              },
+              "next": {
+                "title": "Documentation de l'API TokpaEnLigne",
+                "permalink": "/docs/developers/api"
+              }
+            },
+            {
+              "unversionedId": "developers/deployment",
+              "id": "developers/deployment",
+              "title": "Déploiement de TokpaEnLigne",
+              "description": "Ce document fournit des instructions sur la façon de déployer l'application TokpaEnLigne. Suivez les étapes ci-dessous pour assurer un déploiement réussi.",
+              "source": "@site/docs/developers/deployment.md",
+              "sourceDirName": "developers",
+              "slug": "/developers/deployment",
+              "permalink": "/docs/developers/deployment",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/developers/deployment.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Documentation de l'API TokpaEnLigne",
+                "permalink": "/docs/developers/api"
+              }
+            },
+            {
+              "unversionedId": "intro",
+              "id": "intro",
+              "title": "Bienvenue sur la documentation de TokpaEnLigne",
+              "description": "Bienvenue dans la documentation officielle de TokpaEnLigne.",
+              "source": "@site/docs/intro.md",
+              "sourceDirName": ".",
+              "slug": "/intro",
+              "permalink": "/docs/intro",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/intro.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "next": {
+                "title": "Guide de démarrage pour les utilisateurs",
+                "permalink": "/docs/users/getting-started"
+              }
+            },
+            {
+              "unversionedId": "partners/agents",
+              "id": "partners/agents",
+              "title": "Agents de TokpaEnLigne",
+              "description": "Bienvenue dans la section dédiée aux agents de TokpaEnLigne. Les agents jouent un rôle crucial dans le développement de notre plateforme en aidant à recruter des vendeurs et à promouvoir les produits dans leurs localités.",
+              "source": "@site/docs/partners/agents.md",
+              "sourceDirName": "partners",
+              "slug": "/partners/agents",
+              "permalink": "/docs/partners/agents",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/partners/agents.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Rôle des Partenaires de Livraison",
+                "permalink": "/docs/partners/delivery"
+              },
+              "next": {
+                "title": "Tableau de bord administratif",
+                "permalink": "/docs/admin/dashboard"
+              }
+            },
+            {
+              "unversionedId": "partners/delivery",
+              "id": "partners/delivery",
+              "title": "Rôle des Partenaires de Livraison",
+              "description": "Les partenaires de livraison jouent un rôle crucial dans l'écosystème de TokpaEnLigne. Ils sont responsables de la livraison des produits commandés par les clients, garantissant ainsi une expérience d'achat fluide et efficace.",
+              "source": "@site/docs/partners/delivery.md",
+              "sourceDirName": "partners",
+              "slug": "/partners/delivery",
+              "permalink": "/docs/partners/delivery",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/partners/delivery.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Traitement des commandes",
+                "permalink": "/docs/vendors/order-processing"
+              },
+              "next": {
+                "title": "Agents de TokpaEnLigne",
+                "permalink": "/docs/partners/agents"
+              }
+            },
+            {
+              "unversionedId": "users/getting-started",
+              "id": "users/getting-started",
+              "title": "Guide de démarrage pour les utilisateurs",
+              "description": "Bienvenue dans le guide de démarrage de TokpaEnLigne. Ce document vous aidera à créer votre compte et à vous familiariser avec la plateforme.",
+              "source": "@site/docs/users/getting-started.md",
+              "sourceDirName": "users",
+              "slug": "/users/getting-started",
+              "permalink": "/docs/users/getting-started",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/users/getting-started.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Bienvenue sur la documentation de TokpaEnLigne",
+                "permalink": "/docs/intro"
+              },
+              "next": {
+                "title": "Passer une commande sur TokpaEnLigne",
+                "permalink": "/docs/users/ordering"
+              }
+            },
+            {
+              "unversionedId": "users/ordering",
+              "id": "users/ordering",
+              "title": "Passer une commande sur TokpaEnLigne",
+              "description": "Dans cette section, nous allons détailler le processus pour rechercher des produits, les ajouter à votre panier et finaliser vos commandes sur la plateforme TokpaEnLigne.",
+              "source": "@site/docs/users/ordering.md",
+              "sourceDirName": "users",
+              "slug": "/users/ordering",
+              "permalink": "/docs/users/ordering",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/users/ordering.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Guide de démarrage pour les utilisateurs",
+                "permalink": "/docs/users/getting-started"
+              },
+              "next": {
+                "title": "Méthodes de paiement",
+                "permalink": "/docs/users/payments"
+              }
+            },
+            {
+              "unversionedId": "users/payments",
+              "id": "users/payments",
+              "title": "Méthodes de paiement",
+              "description": "Dans cette section, nous allons explorer les différentes méthodes de paiement disponibles sur la plateforme TokpaEnLigne, ainsi que les mesures de sécurité mises en place pour garantir la sécurité de vos transactions.",
+              "source": "@site/docs/users/payments.md",
+              "sourceDirName": "users",
+              "slug": "/users/payments",
+              "permalink": "/docs/users/payments",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/users/payments.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Passer une commande sur TokpaEnLigne",
+                "permalink": "/docs/users/ordering"
+              },
+              "next": {
+                "title": "Inscription des Vendeurs sur TokpaEnLigne",
+                "permalink": "/docs/vendors/registration"
+              }
+            },
+            {
+              "unversionedId": "vendors/order-processing",
+              "id": "vendors/order-processing",
+              "title": "Traitement des commandes",
+              "description": "Dans cette section, nous allons expliquer comment les vendeurs peuvent traiter les commandes reçues des clients et gérer leurs ventes sur la plateforme TokpaEnLigne.",
+              "source": "@site/docs/vendors/order-processing.md",
+              "sourceDirName": "vendors",
+              "slug": "/vendors/order-processing",
+              "permalink": "/docs/vendors/order-processing",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/vendors/order-processing.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Gestion de la boutique en ligne",
+                "permalink": "/docs/vendors/shop-management"
+              },
+              "next": {
+                "title": "Rôle des Partenaires de Livraison",
+                "permalink": "/docs/partners/delivery"
+              }
+            },
+            {
+              "unversionedId": "vendors/registration",
+              "id": "vendors/registration",
+              "title": "Inscription des Vendeurs sur TokpaEnLigne",
+              "description": "Bienvenue dans la section dédiée à l'inscription des vendeurs sur TokpaEnLigne. Ce guide vous accompagnera à travers le processus d'inscription et vous fournira toutes les informations nécessaires pour créer votre boutique en ligne.",
+              "source": "@site/docs/vendors/registration.md",
+              "sourceDirName": "vendors",
+              "slug": "/vendors/registration",
+              "permalink": "/docs/vendors/registration",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/vendors/registration.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Méthodes de paiement",
+                "permalink": "/docs/users/payments"
+              },
+              "next": {
+                "title": "Gestion de la boutique en ligne",
+                "permalink": "/docs/vendors/shop-management"
+              }
+            },
+            {
+              "unversionedId": "vendors/shop-management",
+              "id": "vendors/shop-management",
+              "title": "Gestion de la boutique en ligne",
+              "description": "Bienvenue dans le guide de gestion de votre boutique en ligne sur TokpaEnLigne. Ce document vous fournira toutes les informations nécessaires pour ajouter, modifier et supprimer des produits, ainsi que pour gérer efficacement votre boutique.",
+              "source": "@site/docs/vendors/shop-management.md",
+              "sourceDirName": "vendors",
+              "slug": "/vendors/shop-management",
+              "permalink": "/docs/vendors/shop-management",
+              "draft": false,
+              "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/vendors/shop-management.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "docs",
+              "previous": {
+                "title": "Inscription des Vendeurs sur TokpaEnLigne",
+                "permalink": "/docs/vendors/registration"
+              },
+              "next": {
+                "title": "Traitement des commandes",
+                "permalink": "/docs/vendors/order-processing"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "docs": [
+              {
+                "type": "category",
+                "label": "Introduction",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "intro"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Utilisateurs",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "users/getting-started"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "users/ordering"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "users/payments"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Vendeurs",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "vendors/registration"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "vendors/shop-management"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "vendors/order-processing"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Partenaires",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "partners/delivery"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "partners/agents"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Administrateurs",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "admin/dashboard"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "admin/user-management"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Développeurs",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "developers/architecture"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "developers/api"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "developers/deployment"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [
+        {
+          "id": "/welcome",
+          "metadata": {
+            "permalink": "/blog/welcome",
+            "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/blog/blog/welcome.md",
+            "source": "@site/blog/welcome.md",
+            "title": "Bienvenue sur le blog de TokpaEnLigne",
+            "description": "Nous sommes ravis de vous accueillir sur le blog de TokpaEnLigne ! Ce blog est dédié à partager des nouvelles, des mises à jour et des conseils concernant notre plateforme de commerce électronique.",
+            "date": "2026-02-21T14:00:37.242Z",
+            "formattedDate": "February 21, 2026",
+            "tags": [],
+            "readingTime": 0.61,
+            "hasTruncateMarker": false,
+            "authors": [],
+            "frontMatter": {}
+          },
+          "content": "Nous sommes ravis de vous accueillir sur le blog de **TokpaEnLigne** ! Ce blog est dédié à partager des nouvelles, des mises à jour et des conseils concernant notre plateforme de commerce électronique.\n\n## Ce que vous pouvez attendre\n\nDans ce blog, vous trouverez :\n\n- Des articles sur les nouvelles fonctionnalités de la plateforme\n- Des conseils pour les utilisateurs, vendeurs et partenaires\n- Des études de cas et des témoignages de succès\n- Des informations sur les événements et les initiatives de TokpaEnLigne\n\nNous espérons que ce blog vous sera utile et informatif. Restez à l'écoute pour nos prochaines publications !\n\n👉 N'hésitez pas à explorer les autres sections de notre documentation pour en savoir plus sur l'utilisation de TokpaEnLigne."
+        }
+      ],
+      "blogListPaginated": [
+        {
+          "items": [
+            "/welcome"
+          ],
+          "metadata": {
+            "permalink": "/blog",
+            "page": 1,
+            "postsPerPage": 10,
+            "totalPages": 1,
+            "totalCount": 1,
+            "blogDescription": "Blog",
+            "blogTitle": "Blog"
+          }
+        }
+      ],
+      "blogTags": {},
+      "blogTagsListPath": "/blog/tags"
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/",
+        "source": "@site/src/pages/index.js"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

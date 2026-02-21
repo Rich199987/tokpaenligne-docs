@@ -1,0 +1,24 @@
+{
+  "unversionedId": "partners/delivery",
+  "id": "partners/delivery",
+  "title": "Rôle des Partenaires de Livraison",
+  "description": "Les partenaires de livraison jouent un rôle crucial dans l'écosystème de TokpaEnLigne. Ils sont responsables de la livraison des produits commandés par les clients, garantissant ainsi une expérience d'achat fluide et efficace.",
+  "source": "@site/docs/partners/delivery.md",
+  "sourceDirName": "partners",
+  "slug": "/partners/delivery",
+  "permalink": "/docs/partners/delivery",
+  "draft": false,
+  "editUrl": "https://github.com/your-org/tokpaenligne-docs/edit/main/docs/partners/delivery.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Traitement des commandes",
+    "permalink": "/docs/vendors/order-processing"
+  },
+  "next": {
+    "title": "Agents de TokpaEnLigne",
+    "permalink": "/docs/partners/agents"
+  }
+}
